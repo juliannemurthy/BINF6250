@@ -152,7 +152,7 @@ Group leader's reflection on the project
 I found this project to be way more tedious than some of the other projects. It was hard for me to understand where to even begin with this project. I spent time tackling the initilization step, and I ran into issues pretty much everywhere, which I wasn't necessarily expecting. The `numpy.random.dirichlet()` function took me some time to understand and figure out how to implement for our algorithm. One of the biggest roadblocks I think we faced as a team this week was timing. We all seemed to have different schedules that did not line up for meetings, and I think we all could have benefitted from a litle more time polishing this project. 
 
 ## Justin
-Other members' reflections on the project
+This project was definitely the hardest one so far. While I thought I understood the algorithm at a conceptual level from the lecture, I found it a lot harder to interpret into code than it usually is. I also found the lack of a sample run with results frustrating, because it made checking the code's functionality very difficult. Our group also struggled to find times to meet before Monday, making the time available for actual implementation short. We benefitted from using that meeting time to discuss the conceptual aspects of the algorithm that we didn't fully understand, bouncing questions off each other and thinking through it as a group.
 
 # Generative AI Appendix
 Claude AI was used to revise our pseudocode.
